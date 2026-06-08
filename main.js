@@ -1,8 +1,6 @@
-/* Edinburgh Tour — main.js */
 (function () {
   'use strict';
 
-  // ─── Theme ──────────────────────────────────────────────
   const html        = document.documentElement;
   const themeBtn    = document.getElementById('themeToggle');
   const STORAGE_KEY = 'et_theme';
@@ -12,7 +10,6 @@
     localStorage.setItem(STORAGE_KEY, theme);
   }
 
-  // Load saved theme (default dark)
   const saved = localStorage.getItem(STORAGE_KEY) || 'dark';
   applyTheme(saved);
 
@@ -21,7 +18,6 @@
     applyTheme(current === 'dark' ? 'light' : 'dark');
   });
 
-  // ─── Hamburger ───────────────────────────────────────────
   const hamburger = document.getElementById('hamburger');
   const mobileNav = document.getElementById('mobileNav');
   const overlay   = document.getElementById('overlay');
@@ -55,12 +51,10 @@
     link.addEventListener('click', closeMenu);
   });
 
-  // Escape key closes menu
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') closeMenu();
   });
 
-  // ─── Navbar scroll shadow ────────────────────────────────
   const navbar = document.getElementById('navbar');
 
   function onScroll() {
@@ -70,7 +64,6 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  // ─── Hero parallax (subtle) ──────────────────────────────
   const heroBg = document.querySelector('.hero-bg');
 
   if (heroBg && window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
@@ -80,7 +73,6 @@
     }, { passive: true });
   }
 
-  // ─── Intersection Observer — fade in sections ────────────
   const animTargets = document.querySelectorAll(
     '.highlight-card, .package-card, .review-box, .gallery-item, .contact-item'
   );
@@ -105,12 +97,10 @@
     io.observe(el);
   });
 
-  // CSS class trigger
   const style = document.createElement('style');
   style.textContent = `.visible { opacity: 1 !important; transform: none !important; }`;
   document.head.appendChild(style);
 
-  // ─── Contact Form ────────────────────────────────────────
   const form    = document.getElementById('contactForm');
   const success = document.getElementById('formSuccess');
 
@@ -126,7 +116,6 @@
       return;
     }
 
-    // Simulate submission
     const btn = form.querySelector('button[type="submit"]');
     btn.textContent = 'Yuborilmoqda...';
     btn.disabled = true;
@@ -142,7 +131,6 @@
     }, 1200);
   });
 
-  // ─── Smooth scroll for anchor links ─────────────────────
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', (e) => {
       const target = document.querySelector(anchor.getAttribute('href'));
@@ -154,7 +142,6 @@
     });
   });
 
-  // ─── Active nav link highlight ───────────────────────────
   const sections  = document.querySelectorAll('section[id], header[id]');
   const navAnchors = document.querySelectorAll('.nav-links a');
 
