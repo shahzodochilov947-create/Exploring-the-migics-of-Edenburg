@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edinburgh Tour | Tarixga Sayohat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo" aria-label="Edinburgh Tour bosh sahifasi">
+      <img src="./image/clipart1350461.png"
+           alt="Edinburgh gerbi" class="logo-icon" />
+      EDINBURGH<span>TOUR</span>
+    </a>
+
+    <nav class="nav-desktop" aria-label="Asosiy menyu">
+      <ul class="nav-links">
+        <li><a href="#home">Bosh sahifa</a></li>
+        <li><a href="#about">Biz haqimizda</a></li>
+        <li><a href="#packages">Paketlar</a></li>
+        <li><a href="#gallery">Galereya</a></li>
+        <li><a href="#reviews">Sharhlar</a></li>
+        <li><a href="#contact">Aloqa</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Mavzuni almashtirish">
+        <span class="icon-sun">☀️</span>
+        <span class="icon-moon">🌙</span>
+      </button>
+      <a href="#packages" class="btn btn-nav">Band qilish</a>
+      <button class="hamburger" id="hamburger" aria-label="Menyuni ochish" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobil menyu" aria-hidden="true">
+    <ul>
+      <li><a href="#home" class="mobile-link">Bosh sahifa</a></li>
+      <li><a href="#about" class="mobile-link">Biz haqimizda</a></li>
+      <li><a href="#packages" class="mobile-link">Paketlar</a></li>
+      <li><a href="#gallery" class="mobile-link">Galereya</a></li>
+      <li><a href="#reviews" class="mobile-link">Sharhlar</a></li>
+      <li><a href="#contact" class="mobile-link">Aloqa</a></li>
+    </ul>
+  </nav>
+  <div class="overlay" id="overlay"></div>
+
+  <main>
+
+    <section class="hero" id="home" aria-label="Asosiy banner">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">🏴󠁧󠁢󠁳󠁣󠁴󠁿 Shotlandiyaning qalbi</p>
+        <h1>Edinburg sirlarini<br /><em>kashf eting</em></h1>
+        <p class="hero-sub">Qadimiy qal'alar, tosh ko'chalar va Shotlandiya ruhini biz bilan his qiling. 10 yillik tajriba, 5000+ mamnun sayohatch.</p>
+        <div class="hero-cta">
+          <a href="#packages" class="btn btn-primary">Hozir band qilish</a>
+          <a href="#about" class="btn btn-ghost">Ko'proq bilish ↓</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>5000+</strong><span>Sayohatchi</span></div>
+          <div class="stat"><strong>10+</strong><span>Yil tajriba</span></div>
+          <div class="stat"><strong>4.9★</strong><span>Reyting</span></div>
+        </div>
+      </div>
+      <div class="hero-scroll-indicator" aria-hidden="true">
+        <span></span>
+      </div>
+    </section>
+
+    <section class="highlights" aria-label="Asosiy yo'nalishlar">
+      <article class="card highlight-card">
+        <figure class="card-icon " aria-hidden="true" style="width: 100%; height: 250px; margin: 0; overflow: hidden;">
+          <img src="./image/pexels-spencphoto-28086723.jpg" alt="" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center;">
+        </figure>
+        <div class="card-body">
+          <h3>Edinburg Qal'asi</h3>
+          <p>Shahar tepasida joylashgan tarixiy mo'jiza. 12-asrdan buyon turgan bu qal'a Shotlandiyaning ramzi hisoblanadi.</p>
+          <a href="#packages" class="card-link">Batafsil →</a>
+        </div>
+      </article>
+      
+      <article class="card highlight-card">
+  <figure class="card-icon" aria-hidden="true" style="width: 100%; height: 250px; margin: 0; overflow: hidden;">
+    <img src="./image/Screenshot 2026-06-08 124253.png"
+         alt="Royal Mile ko'chasi" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center;" />
+  </figure>
+  <div class="card-body">
+    <h3>Royal Mile</h3>
+    <p>Eng mashhur va qadimiy ko'cha bo'ylab sayohat. Hunarmandlar do'konlari, tarixiy binolar va jonli atmosfera.</p>
+    <a href="#packages" class="card-link">Batafsil →</a>
+  </div>
+</article>
+      <article class="card highlight-card">
+  <figure class="card-icon" aria-hidden="true" style="width: 100%; height: 250px; margin: 0; overflow: hidden;">
+    <img src="./image/Screenshot 2026-06-08 124706.png"
+         alt="Edinburg tungi manzarasi" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center;" />
+  </figure>
+  <div class="card-body">
+    <h3>Tungi Sayohat</h3>
+    <p>Shaharning sirli va afsonaviy tungi ko'rinishi. Ghost Tour — eng mashhur tungi ekskursiyamiz.</p>
+    <a href="#packages" class="card-link">Batafsil →</a>
+  </div>
+</article>
+    </section>
+
+    <section class="about-section" id="about" aria-label="Biz haqimizda">
+      <div class="about-container">
+        <div class="about-text">
+          <p class="section-eyebrow">Nima uchun biz?</p>
+          <h2>Nega aynan bizni tanlashadi?</h2>
+          <p>Biz 10 yildan ortiq vaqtdan beri Edinburg bo'ylab ekskursiyalar tashkil qilamiz. Bizning gidlarimiz nafaqat tarixni bilishadi, balki uni jonli va qiziqarli hikoya qilib berishadi.</p>
+          <ul class="about-list" role="list">
+            <li>
+              <span class="check-icon" aria-hidden="true">✓</span>
+              <div><strong>Professional mahalliy gidlar</strong><br/>Shotlandiyalik, inglizcha va o'zbekcha gapiruvchi gidlar</div>
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">✓</span>
+              <div><strong>Yashirin joylarga sayohat</strong><br/>Oddiy turistlar bormaydigan maxfiy lokatsiyalar</div>
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">✓</span>
+              <div><strong>Hamyonbop narxlar</strong><br/>Har bir byudjetga mos 3 xil paket</div>
+            </li>
+          </ul>
+          <a href="#packages" class="btn btn-primary" style="margin-top:1.5rem;display:inline-block;">Paketlarni ko'rish</a>
+        </div>
+        <figure class="about-img-box">
+          <img src="./image/Screenshot 2026-06-08 130036.png"
+               alt="Edinburg qal'asi panoramasi" loading="lazy" />
+          <figcaption class="about-badge">
+            <strong>10+</strong> yillik tajriba
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="tour-packages" id="packages" aria-label="Sayohat paketlari">
+      <div class="section-header">
+        <p class="section-eyebrow">Narxlar</p>
+        <h2 class="section-title">Sayohat paketlari</h2>
+        <p class="section-sub">Har bir sayohatchi uchun mos variant toping</p>
+      </div>
+      <div class="package-grid">
+        <article class="package-card">
+          <header class="package-header">
+            <div class="package-icon">🚶</div>
+            <h3>Ekonom</h3>
+          </header>
+          <div class="price"><span>£</span>25</div>
+          <ul class="package-features" role="list">
+            <li>✓ 3 soatlik piyoda sayohat</li>
+            <li>✓ Professional gid xizmati</li>
+            <li>✓ Royal Mile ekskursiyasi</li>
+            <li>✗ Muzey kirish chiptalari</li>
+            <li>✗ Transport xizmati</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline package-btn">Tanlash</a>
+        </article>
+
+        <article class="package-card featured">
+          <div class="badge">⭐ Mashhur</div>
+          <header class="package-header">
+            <div class="package-icon">🏰</div>
+            <h3>Standart</h3>
+          </header>
+          <div class="price"><span>£</span>55</div>
+          <ul class="package-features" role="list">
+            <li>✓ Barcha muzeylarga kirish</li>
+            <li>✓ Tushlik bilan birga</li>
+            <li>✓ 6 soatlik to'liq tur</li>
+            <li>✓ Audio gid qurilmasi</li>
+            <li>✗ Shaxsiy transport</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary package-btn">Tanlash</a>
+        </article>
+
+        <article class="package-card">
+          <header class="package-header">
+            <div class="package-icon">👑</div>
+            <h3>Premium</h3>
+          </header>
+          <div class="price"><span>£</span>99</div>
+          <ul class="package-features" role="list">
+            <li>✓ Shaxsiy transport</li>
+            <li>✓ 5 yulduzli restoran</li>
+            <li>✓ 2 kunlik to'liq dastur</li>
+            <li>✓ Maxfiy joylarga kirish</li>
+            <li>✓ Suvenir sovg'a</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline package-btn">Tanlash</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery" aria-label="Fotogalereya">
+      <div class="section-header">
+        <p class="section-eyebrow">Vizual sayohat</p>
+        <h2 class="section-title">Fotogalereya</h2>
+      </div>
+      <div class="gallery-layout">
+        <figure class="gallery-item large">
+          <img src="./image/Screenshot 2026-06-08 131103.png"
+               alt="Edinburg Qal'asi" loading="lazy" />
+          <figcaption>Edinburg Qal'asi</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="./image/Screenshot 2026-06-08 124253.png"
+               alt="Royal Mile" loading="lazy" />
+          <figcaption>Royal Mile</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="./image/Screenshot 2026-06-08 130036.png"
+               alt="Shahar manzarasi" loading="lazy" />
+          <figcaption>Shahar manzarasi</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="./image/Screenshot 2026-06-08 130632.png"
+               alt="Arthur's Seat tog'i" loading="lazy" />
+          <figcaption>Arthur's Seat</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="./image/Screenshot 2026-06-08 130829.png"
+               alt="Holyrood saroyi" loading="lazy" />
+          <figcaption>Holyrood Saroyi</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="reviews" id="reviews" aria-label="Mijozlar sharhlari">
+      <div class="section-header">
+        <p class="section-eyebrow">Fikrlar</p>
+        <h2 class="section-title">Mijozlarimiz nima deydi?</h2>
+      </div>
+      <div class="review-container">
+        <article class="review-box">
+          <div class="review-stars" aria-label="5 yulduz">★★★★★</div>
+          <blockquote>
+            <p>"Ajoyib tajriba! Edinburgni bunday tomondan ko'raman deb o'ylamagandim. Gidimiz Shotlandiya tarixini shunchalar qiziqarli qilib aytdiki, vaqt qanday o'tgani sezilmadi."</p>
+          </blockquote>
+          <footer class="review-author">
+            <img src="https://i.pravatar.cc/60?img=11" alt="Azizbek R." />
+            <div>
+              <strong>Azizbek R.</strong>
+              <span>Toshkent, O'zbekiston</span>
+            </div>
+          </footer>
+        </article>
+        <article class="review-box">
+          <div class="review-stars" aria-label="5 yulduz">★★★★★</div>
+          <blockquote>
+            <p>"Gidlar juda hushmuomala va bilimli. Premium paket tanlaganim to'g'ri bo'ldi — 5 yulduzli restoranda tushlik unutilmaydi. Hammaga tavsiya qilaman!"</p>
+          </blockquote>
+          <footer class="review-author">
+            <img src="https://i.pravatar.cc/60?img=5" alt="Malika S." />
+            <div>
+              <strong>Malika S.</strong>
+              <span>Samarqand, O'zbekiston</span>
+            </div>
+          </footer>
+        </article>
+        <article class="review-box">
+          <div class="review-stars" aria-label="5 yulduz">★★★★★</div>
+          <blockquote>
+            <p>"Tungi Ghost Tour — hayotimdagi eng yodga oladigan kechalardan biri! Bolalarim ham juda mazza qildi. Keyingi yil yana boramiz!"</p>
+          </blockquote>
+          <footer class="review-author">
+            <img src="https://i.pravatar.cc/60?img=33" alt="Jamshid K." />
+            <div>
+              <strong>Jamshid K.</strong>
+              <span>Andijon, O'zbekiston</span>
+            </div>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-label="Bog'lanish">
+      <div class="section-header">
+        <p class="section-eyebrow">Savollaringiz bormi?</p>
+        <h2 class="section-title">Biz bilan bog'laning</h2>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">📍</span>
+            <div>
+              <strong>Manzil</strong>
+              <p>Royal Mile, 123, Edinburgh, EH1 1PB, UK</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">📞</span>
+            <div>
+              <strong>Telefon</strong>
+              <p><a href="tel:+441312345678">+44 131 234 5678</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">✉️</span>
+            <div>
+              <strong>Email</strong>
+              <p><a href="mailto:info@edinburghtour.com">info@edinburghtour.com</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">🕐</span>
+            <div>
+              <strong>Ish vaqti</strong>
+              <p>Du–Yak: 08:00 – 20:00</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Ismingiz</label>
+            <input type="text" id="name" name="name" placeholder="Azizbek Rahimov" required autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="azizbek@mail.com" required autocomplete="email" />
+          </div>
+          <div class="form-group">
+            <label for="package">Paket tanlang</label>
+            <select id="package" name="package">
+              <option value="">— Tanlang —</option>
+              <option value="ekonom">Ekonom (£25)</option>
+              <option value="standart">Standart (£55)</option>
+              <option value="premium">Premium (£99)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Xabar</label>
+            <textarea id="message" name="message" rows="4" placeholder="Savolingizni yozing..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%">Yuborish →</button>
+          <p class="form-success" id="formSuccess" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  
+  <footer class="main-footer" aria-label="Sahifa pastki qismi">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <a href="#home" class="logo footer-logo" aria-label="Bosh sahifaga qaytish">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Edinburgh_coat_of_arms.svg/60px-Edinburgh_coat_of_arms.svg.png"
+               alt="Edinburgh gerbi" class="logo-icon" />
+          EDINBURGH<span>TOUR</span>
+        </a>
+        <p>Shotlandiyaning qadimiy poytaxtini biz bilan kashf eting. Unutilmas taassurotlar kafolatlangan.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Sahifalar">
+        <h4>Sahifalar</h4>
+        <ul>
+          <li><a href="#home">Bosh sahifa</a></li>
+          <li><a href="#about">Biz haqimizda</a></li>
+          <li><a href="#packages">Paketlar</a></li>
+          <li><a href="#gallery">Galereya</a></li>
+        </ul>
+      </nav>
+      <div class="footer-social">
+        <h4>Ijtimoiy tarmoqlar</h4>
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            Instagram
+          </a>
+          <a href="https://t.me" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Telegram">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+            Telegram
+          </a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            Facebook
+          </a>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2024 Edinburgh Tour. Barcha huquqlar himoyalangan.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
